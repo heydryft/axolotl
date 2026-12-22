@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>core.trainers.grpo.replay_buffer – Axolotl</title>
+<title>core.trainers.async_grpo.scoring – Axolotl</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -73,14 +73,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../favicon.jpg" rel="icon" type="image/jpeg">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-5226b1ca1a5d857553e253658efe2f5a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-0c8fca473e0ee24edf0b991949e756d2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -122,11 +123,11 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 <link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand " data-bs-theme="dark">
+    <nav class="navbar navbar-expand " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../../index.html" class="navbar-brand navbar-brand-logo">
@@ -142,13 +143,13 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
           <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
   </nav>
@@ -156,7 +157,7 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
@@ -167,13 +168,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Getting Started</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Getting Started</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../docs/getting-started.html" class="sidebar-item-text sidebar-link">
@@ -206,13 +204,28 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
- <span class="menu-text">Model Guides</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Model Guides</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../docs/models/cohere-transcribe-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Cohere Transcribe 2</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../docs/models/qwen4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Qwen 4</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../docs/models/mistral-large-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mistral Large 4</span></a>
+  </div>
+</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../docs/models/beam.html" class="sidebar-item-text sidebar-link">
@@ -323,13 +336,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
- <span class="menu-text">Ministral3</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Ministral3</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth3 ">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth3 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../docs/models/ministral3.html" class="sidebar-item-text sidebar-link">
@@ -352,13 +362,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
- <span class="menu-text">Magistral</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Magistral</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth3 ">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth3 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../docs/models/magistral.html" class="sidebar-item-text sidebar-link">
@@ -572,12 +579,12 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../../docs/dataset-formats/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Dataset Formats</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Dataset Formats</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true" aria-label="Toggle section: Dataset Formats">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../docs/dataset-formats/pretraining.html" class="sidebar-item-text sidebar-link">
@@ -618,13 +625,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">Deployments</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Deployments</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../docs/docker.html" class="sidebar-item-text sidebar-link">
@@ -681,6 +685,12 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../../docs/runcrate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Runcrate</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../../docs/amd_hpc.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">AMD GPUs on HPC Systems</span></a>
   </div>
@@ -695,13 +705,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">How To Guides</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">How To Guides</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../docs/multimodal.html" class="sidebar-item-text sidebar-link">
@@ -808,13 +815,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
- <span class="menu-text">Core Concepts</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Core Concepts</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../docs/batch_vs_grad.html" class="sidebar-item-text sidebar-link">
@@ -861,13 +865,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
- <span class="menu-text">Advanced Features</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Advanced Features</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../docs/fsdp_qlora.html" class="sidebar-item-text sidebar-link">
@@ -894,8 +895,8 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../docs/gradient_checkpointing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Gradient Checkpointing, Activation Offloading, and Layer Offloading</span></a>
+  <a href="../../docs/activation_checkpointing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Activation Checkpointing &amp; Offloading</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -914,13 +915,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
- <span class="menu-text">Troubleshooting</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">Troubleshooting</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../docs/faq.html" class="sidebar-item-text sidebar-link">
@@ -953,30 +951,61 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#axolotl.core.trainers.grpo.replay_buffer" id="toc-axolotl.core.trainers.grpo.replay_buffer" class="nav-link active" data-scroll-target="#axolotl.core.trainers.grpo.replay_buffer">core.trainers.grpo.replay_buffer</a>
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring" id="toc-axolotl.core.trainers.async_grpo.scoring" class="nav-link active" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring">core.trainers.async_grpo.scoring</a>
   <ul class="collapse">
   <li><a href="#classes" id="toc-classes" class="nav-link" data-scroll-target="#classes">Classes</a>
   <ul class="collapse">
-  <li><a href="#axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer" id="toc-axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer" class="nav-link" data-scroll-target="#axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer">ReplayBuffer</a></li>
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring.GroupedQueue" id="toc-axolotl.core.trainers.async_grpo.scoring.GroupedQueue" class="nav-link" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring.GroupedQueue">GroupedQueue</a></li>
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring.ScoredRow" id="toc-axolotl.core.trainers.async_grpo.scoring.ScoredRow" class="nav-link" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring.ScoredRow">ScoredRow</a></li>
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring.ScoringCollator" id="toc-axolotl.core.trainers.async_grpo.scoring.ScoringCollator" class="nav-link" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring.ScoringCollator">ScoringCollator</a></li>
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring.StepPlanner" id="toc-axolotl.core.trainers.async_grpo.scoring.StepPlanner" class="nav-link" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring.StepPlanner">StepPlanner</a></li>
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring.TrainerScorer" id="toc-axolotl.core.trainers.async_grpo.scoring.TrainerScorer" class="nav-link" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring.TrainerScorer">TrainerScorer</a></li>
+  </ul></li>
+  <li><a href="#functions" id="toc-functions" class="nav-link" data-scroll-target="#functions">Functions</a>
+  <ul class="collapse">
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring.check_step_capacity" id="toc-axolotl.core.trainers.async_grpo.scoring.check_step_capacity" class="nav-link" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring.check_step_capacity">check_step_capacity</a></li>
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring.chunk_inputs" id="toc-axolotl.core.trainers.async_grpo.scoring.chunk_inputs" class="nav-link" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring.chunk_inputs">chunk_inputs</a></li>
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring.chunk_sequences" id="toc-axolotl.core.trainers.async_grpo.scoring.chunk_sequences" class="nav-link" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring.chunk_sequences">chunk_sequences</a></li>
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring.pack_sequences" id="toc-axolotl.core.trainers.async_grpo.scoring.pack_sequences" class="nav-link" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring.pack_sequences">pack_sequences</a></li>
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring.score_step" id="toc-axolotl.core.trainers.async_grpo.scoring.score_step" class="nav-link" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring.score_step">score_step</a></li>
+  <li><a href="#axolotl.core.trainers.async_grpo.scoring.unpack_sequences" id="toc-axolotl.core.trainers.async_grpo.scoring.unpack_sequences" class="nav-link" data-scroll-target="#axolotl.core.trainers.async_grpo.scoring.unpack_sequences">unpack_sequences</a></li>
   </ul></li>
   </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
 
-<section id="axolotl.core.trainers.grpo.replay_buffer" class="level1">
-<h1>core.trainers.grpo.replay_buffer</h1>
-<p><code>core.trainers.grpo.replay_buffer</code></p>
-<p>Simple replay buffer for storing and sampling high-signal rollout groups.</p>
+<section id="axolotl.core.trainers.async_grpo.scoring" class="level1">
+<h1>core.trainers.async_grpo.scoring</h1>
+<p><code>core.trainers.async_grpo.scoring</code></p>
+<p>Scoring async GRPO rollouts on the trainer.</p>
+<p>Some rewards need the GPU: a reward model, or EBFT’s feature network. TRL’s rollout
+process is CUDA-free, so with trainer scorers it scores only its own reward columns and
+leaves each sample’s advantage pending (see <code>AxolotlRolloutLoop</code>). The trainer then
+scores whole groups collectively, on every rank, before training on them:</p>
+<ol type="1">
+<li><code>GroupedQueue</code> releases a group’s samples together, once all of them arrived.</li>
+<li><code>StepPlanner</code> replaces TRL’s batchers: it plans one optimizer step at a time
+(<code>gradient_accumulation_steps</code> micro-batches of one row per rank) so that no
+group straddles two steps, and no row is empty.</li>
+<li><code>ScoringCollator</code> adds the samples’ ids, their rollout-side rewards and each
+scorer’s inputs to TRL’s packed micro-batch.</li>
+<li><code>score_step</code>, called from <code>get_batch_samples</code> on every rank, runs each scorer’s
+forward on the rank’s micro-batches, all-gathers the features, computes group
+rewards and advantages, and writes them into the micro-batches. Samples that
+carry no gradient (zero advantage, or truncated under
+<code>mask_truncated_completions</code>) are taken out of the loss and its normalization,
+which is what dropping them before packing would have done.</li>
+</ol>
 <section id="classes" class="level2">
 <h2 class="anchored" data-anchor-id="classes">Classes</h2>
 <table class="caption-top table">
@@ -988,17 +1017,79 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </thead>
 <tbody>
 <tr class="odd">
-<td><a href="#axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer">ReplayBuffer</a></td>
-<td>Min-heap replay buffer that keeps the highest-scoring rollout groups.</td>
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.GroupedQueue">GroupedQueue</a></td>
+<td>A view of the rollout queue that releases each group’s samples together.</td>
+</tr>
+<tr class="even">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.ScoredRow">ScoredRow</a></td>
+<td>A <code>TreeRow</code> that also carries the group extras assigned to it.</td>
+</tr>
+<tr class="odd">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.ScoringCollator">ScoringCollator</a></td>
+<td>TRL’s collator plus what <code>score_step</code> needs on every rank.</td>
+</tr>
+<tr class="even">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.StepPlanner">StepPlanner</a></td>
+<td>Plans one optimizer step at a time, keeping every group inside one step.</td>
+</tr>
+<tr class="odd">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.TrainerScorer">TrainerScorer</a></td>
+<td>One reward column computed on the trainer from a group’s samples.</td>
 </tr>
 </tbody>
 </table>
-<section id="axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer" class="level3">
-<h3 class="anchored" data-anchor-id="axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer">ReplayBuffer</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>core.trainers.grpo.replay_buffer.ReplayBuffer(max_size)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Min-heap replay buffer that keeps the highest-scoring rollout groups.
-Groups are scored by signal quality (advantage magnitude * reward variance).
-When sampling, groups are drawn proportional to their scores.</p>
+<section id="axolotl.core.trainers.async_grpo.scoring.GroupedQueue" class="level3">
+<h3 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.GroupedQueue">GroupedQueue</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.GroupedQueue(inner)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>A view of the rollout queue that releases each group’s samples together.</p>
+<p>A bare <code>int</code> group id (a group with nothing to train) passes straight through.</p>
+</section>
+<section id="axolotl.core.trainers.async_grpo.scoring.ScoredRow" class="level3">
+<h3 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.ScoredRow">ScoredRow</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.ScoredRow()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>A <code>TreeRow</code> that also carries the group extras assigned to it.</p>
+</section>
+<section id="axolotl.core.trainers.async_grpo.scoring.ScoringCollator" class="level3">
+<h3 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.ScoringCollator">ScoringCollator</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.ScoringCollator(</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    progress<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    recorder<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    scorers<span class="op">=</span><span class="bu">list</span>(),</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>TRL’s collator plus what <code>score_step</code> needs on every rank.</p>
+</section>
+<section id="axolotl.core.trainers.async_grpo.scoring.StepPlanner" class="level3">
+<h3 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.StepPlanner">StepPlanner</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.StepPlanner(</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    dataset,</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    <span class="op">*</span>,</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    num_processes,</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>    steps,</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>    token_budget,</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    samples_per_row,</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>    scorers,</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>    metrics,</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>    share_prefixes<span class="op">=</span><span class="va">True</span>,</span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>    stop_token_ids<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>    progress<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Plans one optimizer step at a time, keeping every group inside one step.</p>
+<p>A step is <code>steps</code> micro-batches of <code>num_processes</code> rows. Samples are placed
+like TRL’s <code>TokenBudgetBatcher</code> (rows holding the group first, then the least
+loaded row they fit), within <code>token_budget</code> unique and trained tokens per row,
+or <code>samples_per_row</code> samples when <code>token_budget &lt;= 0</code>. When a group does not
+fit, the step is rebuilt from the groups accepted so far and emitted, and the group
+opens the next step. Empty rows, which would desync collectives, are filled by
+spreading the samples, or failing that with a copy of a sample that trains no
+token and is not scored.</p>
+</section>
+<section id="axolotl.core.trainers.async_grpo.scoring.TrainerScorer" class="level3">
+<h3 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.TrainerScorer">TrainerScorer</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.TrainerScorer()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>One reward column computed on the trainer from a group’s samples.</p>
+<p><code>group_extras</code> and <code>collate</code> run on rank 0 while steps are planned and packed;
+<code>features</code> runs on every rank for every micro-batch, so it may run collective
+forwards (FSDP); <code>group_rewards</code> runs on every rank, on the gathered features.</p>
 <section id="methods" class="level4">
 <h4 class="anchored" data-anchor-id="methods">Methods</h4>
 <table class="caption-top table">
@@ -1010,28 +1101,142 @@ When sampling, groups are drawn proportional to their scores.</p>
 </thead>
 <tbody>
 <tr class="odd">
-<td><a href="#axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer.add">add</a></td>
-<td>Add a group to the buffer. If full, replaces lowest-scoring entry.</td>
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.TrainerScorer.collate">collate</a></td>
+<td>Per-row input tensors for <code>features</code> and their padding values.</td>
 </tr>
 <tr class="even">
-<td><a href="#axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer.sample">sample</a></td>
-<td>Sample groups weighted by their scores. Returns None if buffer is empty.</td>
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.TrainerScorer.features">features</a></td>
+<td><code>(uids, features)</code> of the sequences in one rank’s chunk of a micro-batch.</td>
+</tr>
+<tr class="odd">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.TrainerScorer.group_extras">group_extras</a></td>
+<td>Sequences scored with a group but not trained, e.g.&nbsp;a reference answer.</td>
+</tr>
+<tr class="even">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.TrainerScorer.group_rewards">group_rewards</a></td>
+<td>Rewards of a group’s samples, and metrics to average over groups.</td>
 </tr>
 </tbody>
 </table>
-<section id="axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer.add" class="level5">
-<h5 class="anchored" data-anchor-id="axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer.add">add</h5>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>core.trainers.grpo.replay_buffer.ReplayBuffer.add(score, data)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Add a group to the buffer. If full, replaces lowest-scoring entry.</p>
+<section id="axolotl.core.trainers.async_grpo.scoring.TrainerScorer.collate" class="level5">
+<h5 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.TrainerScorer.collate">collate</h5>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.TrainerScorer.collate(rows, index)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Per-row input tensors for <code>features</code> and their padding values.</p>
+<p><code>index</code> is this scorer’s position, which marks its entries in
+<code>row.extras</code>. Every row must yield input for <code>features</code>, also when it
+holds only filler samples (uid -1), so that collective forwards line up
+across ranks. Keys prefixed <code>c{j}_</code> split a row into chunks, each scored
+by its own <code>features</code> call; every row of a micro-batch must then have the
+same number of chunks, for the same reason.</p>
 </section>
-<section id="axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer.sample" class="level5">
-<h5 class="anchored" data-anchor-id="axolotl.core.trainers.grpo.replay_buffer.ReplayBuffer.sample">sample</h5>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>core.trainers.grpo.replay_buffer.ReplayBuffer.sample(num_samples)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Sample groups weighted by their scores. Returns None if buffer is empty.</p>
+<section id="axolotl.core.trainers.async_grpo.scoring.TrainerScorer.features" class="level5">
+<h5 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.TrainerScorer.features">features</h5>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.TrainerScorer.features(trainer, inputs)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><code>(uids, features)</code> of the sequences in one rank’s chunk of a micro-batch.</p>
+</section>
+<section id="axolotl.core.trainers.async_grpo.scoring.TrainerScorer.group_extras" class="level5">
+<h5 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.TrainerScorer.group_extras">group_extras</h5>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.TrainerScorer.group_extras(samples)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Sequences scored with a group but not trained, e.g.&nbsp;a reference answer.</p>
+</section>
+<section id="axolotl.core.trainers.async_grpo.scoring.TrainerScorer.group_rewards" class="level5">
+<h5 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.TrainerScorer.group_rewards">group_rewards</h5>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.TrainerScorer.group_rewards(</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    sample_features,</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>    extra_features,</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Rewards of a group’s samples, and metrics to average over groups.</p>
+</section>
+</section>
+</section>
+</section>
+<section id="functions" class="level2">
+<h2 class="anchored" data-anchor-id="functions">Functions</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.check_step_capacity">check_step_capacity</a></td>
+<td>Fail early when a group can never fit in one optimizer step.</td>
+</tr>
+<tr class="even">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.chunk_inputs">chunk_inputs</a></td>
+<td>One scorer’s micro-batch inputs, split into its <code>c{j}_</code> chunks in order.</td>
+</tr>
+<tr class="odd">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.chunk_sequences">chunk_sequences</a></td>
+<td>Indices of <code>sequences</code> split into chunks that pack to <code>token_budget</code> tokens.</td>
+</tr>
+<tr class="even">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.pack_sequences">pack_sequences</a></td>
+<td>Tree-pack token sequences for a no-grad forward, with <code>TreeRow.pack</code>.</td>
+</tr>
+<tr class="odd">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.score_step">score_step</a></td>
+<td>Score one optimizer step’s micro-batches in place (see module doc).</td>
+</tr>
+<tr class="even">
+<td><a href="#axolotl.core.trainers.async_grpo.scoring.unpack_sequences">unpack_sequences</a></td>
+<td>Cut one rank’s padded <code>pack_sequences</code> output back to model inputs.</td>
+</tr>
+</tbody>
+</table>
+<section id="axolotl.core.trainers.async_grpo.scoring.check_step_capacity" class="level3">
+<h3 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.check_step_capacity">check_step_capacity</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.check_step_capacity(</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    group_rows,</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    steps,</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    num_processes,</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    token_budget,</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    samples_per_row,</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Fail early when a group can never fit in one optimizer step.</p>
+</section>
+<section id="axolotl.core.trainers.async_grpo.scoring.chunk_inputs" class="level3">
+<h3 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.chunk_inputs">chunk_inputs</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.chunk_inputs(inputs)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>One scorer’s micro-batch inputs, split into its <code>c{j}_</code> chunks in order.</p>
+</section>
+<section id="axolotl.core.trainers.async_grpo.scoring.chunk_sequences" class="level3">
+<h3 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.chunk_sequences">chunk_sequences</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.chunk_sequences(</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>    sequences,</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    token_budget,</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>    share_prefixes,</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Indices of <code>sequences</code> split into chunks that pack to <code>token_budget</code> tokens.</p>
+<p>Bounds the memory of a scoring forward, whose sequences (references, whole
+conversations) the planner’s budget for trained tokens does not cover. A
+sequence longer than the budget is scored alone.</p>
+</section>
+<section id="axolotl.core.trainers.async_grpo.scoring.pack_sequences" class="level3">
+<h3 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.pack_sequences">pack_sequences</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.pack_sequences(sequences, share_prefixes<span class="op">=</span><span class="va">True</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Tree-pack token sequences for a no-grad forward, with <code>TreeRow.pack</code>.</p>
+<p>Besides the model inputs (<code>input_ids</code>, <code>position_ids</code>, and the <code>tree_*</code> keys
+in <code>TreeRow.pack</code>’s format), returns <code>positions</code>: the packed position of each
+sequence’s tokens, laid end to end, with <code>offsets</code> marking where each sequence
+starts, and <code>sizes</code>: the lengths of <code>input_ids</code> and <code>offsets</code>, so a padded
+copy can be cut back.</p>
+</section>
+<section id="axolotl.core.trainers.async_grpo.scoring.score_step" class="level3">
+<h3 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.score_step">score_step</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.score_step(trainer, batches)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Score one optimizer step’s micro-batches in place (see module doc).</p>
+<p>On rank 0, returns the reward names and each sample’s reward columns and
+advantage, for the <code>on_rollouts_scored</code> hook.</p>
+</section>
+<section id="axolotl.core.trainers.async_grpo.scoring.unpack_sequences" class="level3">
+<h3 class="anchored" data-anchor-id="axolotl.core.trainers.async_grpo.scoring.unpack_sequences">unpack_sequences</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>core.trainers.async_grpo.scoring.unpack_sequences(inputs)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Cut one rank’s padded <code>pack_sequences</code> output back to model inputs.</p>
 
 
-</section>
-</section>
 </section>
 </section>
 </section>
@@ -1110,12 +1315,13 @@ When sampling, groups are drawn proportional to their scores.</p>
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/docs\.axolotl\.ai");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1124,8 +1330,69 @@ When sampling, groups are drawn proportional to their scores.</p>
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1139,6 +1406,7 @@ When sampling, groups are drawn proportional to their scores.</p>
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1301,44 +1569,54 @@ When sampling, groups are drawn proportional to their scores.</p>
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1436,6 +1714,9 @@ When sampling, groups are drawn proportional to their scores.</p>
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

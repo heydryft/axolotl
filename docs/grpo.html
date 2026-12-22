@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -74,14 +74,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../favicon.jpg" rel="icon" type="image/jpeg">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-5226b1ca1a5d857553e253658efe2f5a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-0c8fca473e0ee24edf0b991949e756d2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -123,11 +124,11 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand " data-bs-theme="dark">
+    <nav class="navbar navbar-expand " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
@@ -143,13 +144,13 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
           <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../docs/multimodal.html">How To Guides</a></li><li class="breadcrumb-item"><a href="../docs/grpo.html">GRPO Training</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../docs/multimodal.html">How To Guides</a></li><li class="breadcrumb-item"><a href="../docs/grpo.html">GRPO Training</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
   </nav>
@@ -157,7 +158,7 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
@@ -168,13 +169,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Getting Started</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Getting Started</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../docs/getting-started.html" class="sidebar-item-text sidebar-link">
@@ -207,13 +205,28 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
- <span class="menu-text">Model Guides</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Model Guides</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../docs/models/cohere-transcribe-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Cohere Transcribe 2</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../docs/models/qwen4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Qwen 4</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../docs/models/mistral-large-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mistral Large 4</span></a>
+  </div>
+</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../docs/models/beam.html" class="sidebar-item-text sidebar-link">
@@ -324,13 +337,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
- <span class="menu-text">Ministral3</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Ministral3</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth3 ">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth3 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../docs/models/ministral3.html" class="sidebar-item-text sidebar-link">
@@ -353,13 +363,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
- <span class="menu-text">Magistral</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Magistral</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth3 ">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth3 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../docs/models/magistral.html" class="sidebar-item-text sidebar-link">
@@ -573,12 +580,12 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../docs/dataset-formats/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Dataset Formats</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Dataset Formats</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true" aria-label="Toggle section: Dataset Formats">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../docs/dataset-formats/pretraining.html" class="sidebar-item-text sidebar-link">
@@ -619,13 +626,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">Deployments</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Deployments</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../docs/docker.html" class="sidebar-item-text sidebar-link">
@@ -682,6 +686,12 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../docs/runcrate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Runcrate</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../docs/amd_hpc.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">AMD GPUs on HPC Systems</span></a>
   </div>
@@ -696,13 +706,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">How To Guides</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">How To Guides</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../docs/multimodal.html" class="sidebar-item-text sidebar-link">
@@ -809,13 +816,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
- <span class="menu-text">Core Concepts</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Core Concepts</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../docs/batch_vs_grad.html" class="sidebar-item-text sidebar-link">
@@ -862,13 +866,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
- <span class="menu-text">Advanced Features</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Advanced Features</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../docs/fsdp_qlora.html" class="sidebar-item-text sidebar-link">
@@ -895,8 +896,8 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../docs/gradient_checkpointing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Gradient Checkpointing, Activation Offloading, and Layer Offloading</span></a>
+  <a href="../docs/activation_checkpointing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Activation Checkpointing &amp; Offloading</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -915,13 +916,10 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
- <span class="menu-text">Troubleshooting</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">Troubleshooting</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../docs/faq.html" class="sidebar-item-text sidebar-link">
@@ -954,7 +952,7 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -976,19 +974,21 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   <li><a href="#reward-models-neural-network-rewards" id="toc-reward-models-neural-network-rewards" class="nav-link" data-scroll-target="#reward-models-neural-network-rewards">Reward models (neural network rewards)</a></li>
   <li><a href="#using-math_verify" id="toc-using-math_verify" class="nav-link" data-scroll-target="#using-math_verify">Using math_verify</a></li>
   </ul></li>
-  <li><a href="#vllm-setup" id="toc-vllm-setup" class="nav-link" data-scroll-target="#vllm-setup">vLLM Setup</a></li>
-  <li><a href="#async-training-features" id="toc-async-training-features" class="nav-link" data-scroll-target="#async-training-features">Async Training Features</a>
+  <li><a href="#vllm-setup" id="toc-vllm-setup" class="nav-link" data-scroll-target="#vllm-setup">vLLM Setup</a>
   <ul class="collapse">
-  <li><a href="#enabling-async-prefetch" id="toc-enabling-async-prefetch" class="nav-link" data-scroll-target="#enabling-async-prefetch">Enabling async prefetch</a></li>
-  <li><a href="#streaming-partial-batch" id="toc-streaming-partial-batch" class="nav-link" data-scroll-target="#streaming-partial-batch">Streaming partial batch</a></li>
-  <li><a href="#zero-advantage-batch-skipping" id="toc-zero-advantage-batch-skipping" class="nav-link" data-scroll-target="#zero-advantage-batch-skipping">Zero-advantage batch skipping</a></li>
-  <li><a href="#replay-buffer" id="toc-replay-buffer" class="nav-link" data-scroll-target="#replay-buffer">Replay buffer</a></li>
-  <li><a href="#deferred-re-rolling" id="toc-deferred-re-rolling" class="nav-link" data-scroll-target="#deferred-re-rolling">Deferred re-rolling</a></li>
-  <li><a href="#parallel-reward-workers" id="toc-parallel-reward-workers" class="nav-link" data-scroll-target="#parallel-reward-workers">Parallel reward workers</a></li>
+  <li><a href="#lora-weight-sync-precision" id="toc-lora-weight-sync-precision" class="nav-link" data-scroll-target="#lora-weight-sync-precision">LoRA weight sync precision</a></li>
+  </ul></li>
+  <li><a href="#sec-async" id="toc-sec-async" class="nav-link" data-scroll-target="#sec-async">Async Training Features</a>
+  <ul class="collapse">
+  <li><a href="#enabling-async-grpo" id="toc-enabling-async-grpo" class="nav-link" data-scroll-target="#enabling-async-grpo">Enabling async GRPO</a></li>
+  <li><a href="#what-axolotl-adds-to-trls-trainer" id="toc-what-axolotl-adds-to-trls-trainer" class="nav-link" data-scroll-target="#what-axolotl-adds-to-trls-trainer">What axolotl adds to TRL’s trainer</a></li>
+  <li><a href="#sec-data-producer-migration" id="toc-sec-data-producer-migration" class="nav-link" data-scroll-target="#sec-data-producer-migration">Migrating from the data producer trainer</a></li>
   </ul></li>
   <li><a href="#importance-sampling-and-off-policy-correction" id="toc-importance-sampling-and-off-policy-correction" class="nav-link" data-scroll-target="#importance-sampling-and-off-policy-correction">Importance Sampling and Off-Policy Correction</a></li>
   <li><a href="#scaling" id="toc-scaling" class="nav-link" data-scroll-target="#scaling">Scaling</a>
   <ul class="collapse">
+  <li><a href="#fused-lm-head" id="toc-fused-lm-head" class="nav-link" data-scroll-target="#fused-lm-head">Fused LM head</a></li>
+  <li><a href="#activation-checkpointing-and-offloading" id="toc-activation-checkpointing-and-offloading" class="nav-link" data-scroll-target="#activation-checkpointing-and-offloading">Activation checkpointing and offloading</a></li>
   <li><a href="#fp8-training" id="toc-fp8-training" class="nav-link" data-scroll-target="#fp8-training">FP8 training</a></li>
   <li><a href="#fsdp-fully-sharded-data-parallel" id="toc-fsdp-fully-sharded-data-parallel" class="nav-link" data-scroll-target="#fsdp-fully-sharded-data-parallel">FSDP (Fully Sharded Data Parallel)</a></li>
   <li><a href="#deepspeed-zero-3" id="toc-deepspeed-zero-3" class="nav-link" data-scroll-target="#deepspeed-zero-3">DeepSpeed ZeRO-3</a></li>
@@ -1003,7 +1003,6 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
   <li><a href="#generation-parameters" id="toc-generation-parameters" class="nav-link" data-scroll-target="#generation-parameters">Generation parameters</a></li>
   <li><a href="#async-pipeline" id="toc-async-pipeline" class="nav-link" data-scroll-target="#async-pipeline">Async pipeline</a></li>
   <li><a href="#importance-sampling" id="toc-importance-sampling" class="nav-link" data-scroll-target="#importance-sampling">Importance sampling</a></li>
-  <li><a href="#replay-and-re-roll" id="toc-replay-and-re-roll" class="nav-link" data-scroll-target="#replay-and-re-roll">Replay and re-roll</a></li>
   <li><a href="#reference-model" id="toc-reference-model" class="nav-link" data-scroll-target="#reference-model">Reference model</a></li>
   <li><a href="#logging" id="toc-logging" class="nav-link" data-scroll-target="#logging">Logging</a></li>
   </ul></li>
@@ -1011,9 +1010,9 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../docs/multimodal.html">How To Guides</a></li><li class="breadcrumb-item"><a href="../docs/grpo.html">GRPO Training</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../docs/multimodal.html">How To Guides</a></li><li class="breadcrumb-item"><a href="../docs/grpo.html">GRPO Training</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">GRPO Training</h1>
 </div>
@@ -1041,7 +1040,7 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 <h2 class="anchored" data-anchor-id="overview">Overview</h2>
 <p>Group Relative Policy Optimization (GRPO) is a reinforcement learning method that improves language models by generating multiple completions per prompt, scoring them with reward functions, and using the relative ranking within each group to compute advantage estimates. Unlike DPO, which requires pre-collected preference pairs, GRPO generates its own training data online and can work with any programmatic reward signal (math correctness, format compliance, code execution results, etc.).</p>
 <p>Use GRPO when you have a task with a verifiable reward signal and want the model to discover solution strategies on its own. Use DPO when you already have human preference data. Use SFT when you have gold-standard completions to imitate directly.</p>
-<p>Axolotl’s GRPO implementation builds on TRL and adds async generation, streaming scoring, importance sampling correction, replay buffers, and multi-GPU scaling via FSDP and DeepSpeed.</p>
+<p>Axolotl’s GRPO implementation builds on TRL. Synchronous GRPO runs on TRL’s <code>GRPOTrainer</code>; async GRPO (<code>async_prefetch: true</code>) runs on TRL’s <code>AsyncGRPOTrainer</code>, extended with zero-signal filtering, parallel reward workers, reward weighting, and a cap on the policy/sampler ratio. Both scale across GPUs with FSDP2; synchronous GRPO also supports DeepSpeed.</p>
 </section>
 <section id="architecture" class="level2">
 <h2 class="anchored" data-anchor-id="architecture">Architecture</h2>
@@ -1050,27 +1049,23 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 ┌──────────────────────┐              ┌──────────────────────────────────┐
 │  vLLM Server         │              │  Trainer                         │
 │                      │   HTTP       │                                  │
-│  Serves base model   │◄────────────►│  Background thread:              │
-│  + LoRA adapter      │  /v1/*       │    Send prompts to vLLM          │
-│                      │  LoRA load   │    Pad &amp; collate completions     │
-│  Punica kernels for  │              │                                  │
-│  LoRA inference      │              │  Main thread:                    │
-│                      │              │    Score completions (rewards)   │
-└──────────────────────┘              │    Compute policy log-probs      │
-                                      │    Calculate advantages          │
-                                      │    PPO-clip gradient update      │
-                                      │    Sync LoRA weights to vLLM     │
-                                      └──────────────────────────────────┘</code></pre>
-<p><strong>Data flow for each training step:</strong></p>
+│  Serves base model   │◄────────────►│  Send prompts to vLLM            │
+│  + LoRA adapter      │  /v1/*       │  Score completions (rewards)     │
+│                      │  LoRA load   │  Calculate advantages            │
+│  Punica kernels for  │              │  Compute policy log-probs        │
+│  LoRA inference      │              │  PPO-clip gradient update        │
+│                      │              │  Sync weights to vLLM            │
+└──────────────────────┘              └──────────────────────────────────┘</code></pre>
+<p><strong>Data flow for each synchronous training step:</strong></p>
 <ol type="1">
-<li>The background thread sends prompts to vLLM, which generates <code>num_generations</code> completions per prompt.</li>
-<li>The main thread scores completions using your reward functions.</li>
+<li>The trainer sends prompts to vLLM, which generates <code>num_generations</code> completions per prompt.</li>
+<li>Completions are scored with your reward functions.</li>
 <li>Advantages are computed within each prompt group (group-relative normalization).</li>
 <li>Policy log-probabilities are computed by running a forward pass on the training model.</li>
 <li>The PPO-clip loss is computed and gradients are applied.</li>
-<li>Periodically, LoRA adapter weights are synced back to vLLM so future generations reflect the updated policy.</li>
+<li>Periodically, weights are synced back to vLLM so future generations reflect the updated policy.</li>
 </ol>
-<p>With async prefetch enabled, step 1 for the <em>next</em> batch runs concurrently with steps 2-6 for the <em>current</em> batch.</p>
+<p><a href="#sec-async">Async GRPO</a> moves steps 1-3 into a separate process that runs continuously, so the trainer never waits for a full batch to finish generating.</p>
 </section>
 <section id="quick-start" class="level2">
 <h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
@@ -1140,47 +1135,48 @@ gtag('config', 'G-9KYCVJBNMQ', { 'anonymize_ip': true});
 <span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
 <span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">use_vllm</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">use_data_producer</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_server_host</span><span class="kw">:</span><span class="at"> </span><span class="fl">0.0.0.0</span></span>
-<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_server_port</span><span class="kw">:</span><span class="at"> </span><span class="dv">8000</span></span>
-<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_server_timeout</span><span class="kw">:</span><span class="at"> </span><span class="dv">300</span></span>
-<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_lora_sync</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">num_generations</span><span class="kw">:</span><span class="at"> </span><span class="dv">8</span></span>
-<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">max_completion_length</span><span class="kw">:</span><span class="at"> </span><span class="dv">512</span></span>
-<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">temperature</span><span class="kw">:</span><span class="at"> </span><span class="fl">0.7</span></span>
-<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reward_funcs</span><span class="kw">:</span></span>
-<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> rewards.accuracy_reward</span></span>
-<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> rewards.format_reward</span></span>
-<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reward_weights</span><span class="kw">:</span></span>
-<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> </span><span class="fl">1.0</span></span>
-<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> </span><span class="fl">0.5</span></span>
-<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a><span class="fu">datasets</span><span class="kw">:</span></span>
-<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="fu">path</span><span class="kw">:</span><span class="at"> openai/gsm8k</span></span>
-<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">name</span><span class="kw">:</span><span class="at"> main</span></span>
-<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">type</span><span class="kw">:</span><span class="at"> rewards.prompt_transform</span></span>
-<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">split</span><span class="kw">:</span><span class="at"> train</span></span>
-<span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-41"><a href="#cb3-41" aria-hidden="true" tabindex="-1"></a><span class="fu">skip_prepare_dataset</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb3-42"><a href="#cb3-42" aria-hidden="true" tabindex="-1"></a><span class="fu">val_set_size</span><span class="kw">:</span><span class="at"> </span><span class="fl">0.0</span></span>
-<span id="cb3-43"><a href="#cb3-43" aria-hidden="true" tabindex="-1"></a><span class="fu">sequence_len</span><span class="kw">:</span><span class="at"> </span><span class="dv">512</span></span>
-<span id="cb3-44"><a href="#cb3-44" aria-hidden="true" tabindex="-1"></a><span class="fu">micro_batch_size</span><span class="kw">:</span><span class="at"> </span><span class="dv">2</span></span>
-<span id="cb3-45"><a href="#cb3-45" aria-hidden="true" tabindex="-1"></a><span class="fu">gradient_accumulation_steps</span><span class="kw">:</span><span class="at"> </span><span class="dv">4</span></span>
-<span id="cb3-46"><a href="#cb3-46" aria-hidden="true" tabindex="-1"></a><span class="fu">max_steps</span><span class="kw">:</span><span class="at"> </span><span class="dv">200</span></span>
-<span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a><span class="fu">learning_rate</span><span class="kw">:</span><span class="at"> </span><span class="fl">5.0e-6</span></span>
-<span id="cb3-48"><a href="#cb3-48" aria-hidden="true" tabindex="-1"></a><span class="fu">optimizer</span><span class="kw">:</span><span class="at"> adamw_torch_fused</span></span>
-<span id="cb3-49"><a href="#cb3-49" aria-hidden="true" tabindex="-1"></a><span class="fu">lr_scheduler</span><span class="kw">:</span><span class="at"> cosine</span></span>
-<span id="cb3-50"><a href="#cb3-50" aria-hidden="true" tabindex="-1"></a><span class="fu">warmup_steps</span><span class="kw">:</span><span class="at"> </span><span class="dv">10</span></span>
-<span id="cb3-51"><a href="#cb3-51" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-52"><a href="#cb3-52" aria-hidden="true" tabindex="-1"></a><span class="fu">bf16</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb3-53"><a href="#cb3-53" aria-hidden="true" tabindex="-1"></a><span class="fu">attn_implementation</span><span class="kw">:</span><span class="at"> flash_attention_2</span></span>
-<span id="cb3-54"><a href="#cb3-54" aria-hidden="true" tabindex="-1"></a><span class="fu">gradient_checkpointing</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb3-55"><a href="#cb3-55" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-56"><a href="#cb3-56" aria-hidden="true" tabindex="-1"></a><span class="fu">special_tokens</span><span class="kw">:</span></span>
-<span id="cb3-57"><a href="#cb3-57" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">pad_token</span><span class="kw">:</span><span class="at"> </span><span class="st">"&lt;|endoftext|&gt;"</span></span>
-<span id="cb3-58"><a href="#cb3-58" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-59"><a href="#cb3-59" aria-hidden="true" tabindex="-1"></a><span class="fu">output_dir</span><span class="kw">:</span><span class="at"> ./grpo-output</span></span>
-<span id="cb3-60"><a href="#cb3-60" aria-hidden="true" tabindex="-1"></a><span class="fu">logging_steps</span><span class="kw">:</span><span class="at"> </span><span class="dv">1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">async_prefetch</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">loss_type</span><span class="kw">:</span><span class="at"> cispo</span><span class="co">            # see Loss below; measured against dapo on LoRA runs</span></span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_server_host</span><span class="kw">:</span><span class="at"> </span><span class="fl">0.0.0.0</span></span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_server_port</span><span class="kw">:</span><span class="at"> </span><span class="dv">8000</span></span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_server_timeout</span><span class="kw">:</span><span class="at"> </span><span class="dv">300</span></span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_lora_sync</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">num_generations</span><span class="kw">:</span><span class="at"> </span><span class="dv">8</span></span>
+<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">max_completion_length</span><span class="kw">:</span><span class="at"> </span><span class="dv">512</span></span>
+<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">temperature</span><span class="kw">:</span><span class="at"> </span><span class="fl">0.7</span></span>
+<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reward_funcs</span><span class="kw">:</span></span>
+<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> rewards.accuracy_reward</span></span>
+<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> rewards.format_reward</span></span>
+<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reward_weights</span><span class="kw">:</span></span>
+<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> </span><span class="fl">1.0</span></span>
+<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> </span><span class="fl">0.5</span></span>
+<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a><span class="fu">datasets</span><span class="kw">:</span></span>
+<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="fu">path</span><span class="kw">:</span><span class="at"> openai/gsm8k</span></span>
+<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">name</span><span class="kw">:</span><span class="at"> main</span></span>
+<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">type</span><span class="kw">:</span><span class="at"> rewards.prompt_transform</span></span>
+<span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">split</span><span class="kw">:</span><span class="at"> train</span></span>
+<span id="cb3-41"><a href="#cb3-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-42"><a href="#cb3-42" aria-hidden="true" tabindex="-1"></a><span class="fu">skip_prepare_dataset</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb3-43"><a href="#cb3-43" aria-hidden="true" tabindex="-1"></a><span class="fu">val_set_size</span><span class="kw">:</span><span class="at"> </span><span class="fl">0.0</span></span>
+<span id="cb3-44"><a href="#cb3-44" aria-hidden="true" tabindex="-1"></a><span class="fu">sequence_len</span><span class="kw">:</span><span class="at"> </span><span class="dv">512</span></span>
+<span id="cb3-45"><a href="#cb3-45" aria-hidden="true" tabindex="-1"></a><span class="fu">micro_batch_size</span><span class="kw">:</span><span class="at"> </span><span class="dv">2</span></span>
+<span id="cb3-46"><a href="#cb3-46" aria-hidden="true" tabindex="-1"></a><span class="fu">gradient_accumulation_steps</span><span class="kw">:</span><span class="at"> </span><span class="dv">4</span></span>
+<span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a><span class="fu">max_steps</span><span class="kw">:</span><span class="at"> </span><span class="dv">200</span></span>
+<span id="cb3-48"><a href="#cb3-48" aria-hidden="true" tabindex="-1"></a><span class="fu">learning_rate</span><span class="kw">:</span><span class="at"> </span><span class="fl">5.0e-6</span></span>
+<span id="cb3-49"><a href="#cb3-49" aria-hidden="true" tabindex="-1"></a><span class="fu">optimizer</span><span class="kw">:</span><span class="at"> adamw_torch_fused</span></span>
+<span id="cb3-50"><a href="#cb3-50" aria-hidden="true" tabindex="-1"></a><span class="fu">lr_scheduler</span><span class="kw">:</span><span class="at"> cosine</span></span>
+<span id="cb3-51"><a href="#cb3-51" aria-hidden="true" tabindex="-1"></a><span class="fu">warmup_steps</span><span class="kw">:</span><span class="at"> </span><span class="dv">10</span></span>
+<span id="cb3-52"><a href="#cb3-52" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-53"><a href="#cb3-53" aria-hidden="true" tabindex="-1"></a><span class="fu">bf16</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb3-54"><a href="#cb3-54" aria-hidden="true" tabindex="-1"></a><span class="fu">attn_implementation</span><span class="kw">:</span><span class="at"> flash_attention_2</span></span>
+<span id="cb3-55"><a href="#cb3-55" aria-hidden="true" tabindex="-1"></a><span class="fu">activation_checkpointing</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb3-56"><a href="#cb3-56" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-57"><a href="#cb3-57" aria-hidden="true" tabindex="-1"></a><span class="fu">special_tokens</span><span class="kw">:</span></span>
+<span id="cb3-58"><a href="#cb3-58" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">pad_token</span><span class="kw">:</span><span class="at"> </span><span class="st">"&lt;|endoftext|&gt;"</span></span>
+<span id="cb3-59"><a href="#cb3-59" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-60"><a href="#cb3-60" aria-hidden="true" tabindex="-1"></a><span class="fu">output_dir</span><span class="kw">:</span><span class="at"> ./grpo-output</span></span>
+<span id="cb3-61"><a href="#cb3-61" aria-hidden="true" tabindex="-1"></a><span class="fu">logging_steps</span><span class="kw">:</span><span class="at"> </span><span class="dv">1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="start-vllm-and-train" class="level3">
 <h3 class="anchored" data-anchor-id="start-vllm-and-train">3. Start vLLM and train</h3>
@@ -1297,7 +1293,7 @@ Warning
 </section>
 <section id="reward-models-neural-network-rewards" class="level3">
 <h3 class="anchored" data-anchor-id="reward-models-neural-network-rewards">Reward models (neural network rewards)</h3>
-<p>Instead of a Python function, you can pass a HuggingFace model path as a reward function. TRL will load it as a reward model and use its scalar output as the reward:</p>
+<p>Instead of a Python function, you can pass a HuggingFace model path as a reward function. TRL will load it as a reward model and use its scalar output as the reward (synchronous GRPO only; async GRPO scores in a process without a GPU):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reward_funcs</span><span class="kw">:</span></span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> OpenAssistant/reward-model-deberta-v3-large-v2</span></span>
@@ -1326,7 +1322,7 @@ Warning
 <span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
 <span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">use_vllm</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
 <span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_lora_sync</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span><span class="co">         # Recommended with LoRA — faster sync, no NCCL contention</span></span>
-<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_sync_interval</span><span class="kw">:</span><span class="at"> </span><span class="dv">5</span><span class="co">        # Sync weights every 5 steps</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">weight_sync_steps</span><span class="kw">:</span><span class="at"> </span><span class="dv">5</span><span class="co">        # Sync weights every 5 steps</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="va">CUDA_VISIBLE_DEVICES</span><span class="op">=</span>0 <span class="ex">axolotl</span> vllm-serve config.yaml   <span class="co"># GPU 0: vLLM</span></span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="va">CUDA_VISIBLE_DEVICES</span><span class="op">=</span>1 <span class="ex">axolotl</span> train config.yaml         <span class="co"># GPU 1: training</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="callout callout-style-default callout-warning callout-titled">
@@ -1342,105 +1338,152 @@ Warning
 <p>vLLM must be restarted between experiments — stale weight syncs corrupt server state. See <a href="../docs/vllm_serving.html#sec-restart">Restart Requirements</a>.</p>
 </div>
 </div>
-</section>
-<section id="async-training-features" class="level2">
-<h2 class="anchored" data-anchor-id="async-training-features">Async Training Features</h2>
-<p>Async GRPO overlaps generation and training to reduce wall-clock time. While the model trains on the current batch, the next batch is already being generated by vLLM.</p>
-<section id="enabling-async-prefetch" class="level3">
-<h3 class="anchored" data-anchor-id="enabling-async-prefetch">Enabling async prefetch</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">use_data_producer</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">async_prefetch</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">prefetch_depth</span><span class="kw">:</span><span class="at"> </span><span class="dv">1</span></span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_sync_interval</span><span class="kw">:</span><span class="at"> </span><span class="dv">2</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="lora-weight-sync-precision" class="level3">
+<h3 class="anchored" data-anchor-id="lora-weight-sync-precision">LoRA weight sync precision</h3>
+<p>Without <code>vllm_lora_sync</code>, the adapter reaches vLLM merged into BF16 weights. At GRPO learning rates the BF16 cast drops most of the LoRA update: vLLM generates from a policy that kept about 24% of the update at <code>learning_rate: 1e-5</code> and about 2.5% at <code>1e-6</code> (Qwen3-1.7B-Base, rank-16 LoRA on all linear layers, step 100). The trainer logs <code>lora_merge/retained</code> at the first sync and every <code>trl.vllm_merge_check_interval</code> steps, and warns when less than half the update survives. Keep the update with one of these options:</p>
 <ul>
-<li><code>use_data_producer: true</code> enables the data producer protocol (required for all async features).</li>
-<li><code>async_prefetch: true</code> runs generation in a background thread.</li>
-<li><code>prefetch_depth</code> controls how many batches to prefetch ahead (1 is usually sufficient).</li>
-<li><code>vllm_sync_interval</code> controls how often LoRA weights are synced to vLLM (every N optimizer steps). Lower values mean fresher generations but more sync overhead.</li>
+<li><code>trl.vllm_lora_sync: true</code> with async GRPO (<code>async_prefetch</code>), which runs in server mode. vLLM then applies the adapter unmerged.</li>
+<li><code>lora_merge_aware: bf16</code> when weights must be merged: colocate mode, the standard trainer, or async GRPO without <code>vllm_lora_sync</code>. The trainer then optimizes the merged BF16 weights directly.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Tip
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Because the background thread generates with slightly stale model weights, async mode benefits from importance sampling correction (see next section). Enable <code>vllm_importance_sampling_correction: true</code> when using <code>async_prefetch: true</code>.</p>
-</div>
-</div>
+<p>See <a href="../docs/vllm_serving.html#sec-merge-rounding">Merged Sync Rounding</a> for details and restrictions.</p>
 </section>
-<section id="streaming-partial-batch" class="level3">
-<h3 class="anchored" data-anchor-id="streaming-partial-batch">Streaming partial batch</h3>
-<p>Instead of scoring the entire batch at once, streaming mode scores one prompt group at a time. This reduces peak memory during scoring and enables finer-grained zero-advantage skipping.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
-<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">streaming_partial_batch</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">streaming_min_groups</span><span class="kw">:</span><span class="at"> </span><span class="dv">1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><code>streaming_min_groups</code> controls the minimum number of prompt groups scored per chunk. Setting it to 1 gives maximum granularity.</p>
 </section>
-<section id="zero-advantage-batch-skipping" class="level3">
-<h3 class="anchored" data-anchor-id="zero-advantage-batch-skipping">Zero-advantage batch skipping</h3>
-<p>When all advantages in a micro-batch are zero (every completion in the group got the same reward), there is no learning signal. This feature skips the forward/backward pass entirely for such micro-batches.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
-<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">skip_zero_advantage_batches</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span><span class="co">   # default</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>This is enabled by default and logged as <code>skipped_zero_adv_batches</code> in training metrics. It is a safety net, not a major optimization – it only saves significant time when the model cannot solve any prompts in the batch.</p>
+<section id="sec-async" class="level2">
+<h2 class="anchored" data-anchor-id="sec-async">Async Training Features</h2>
+<p>Async GRPO decouples generation from training. It runs on TRL’s <code>AsyncGRPOTrainer</code>:</p>
+<ul>
+<li>A CUDA-free rollout process streams requests to the vLLM server (at most <code>max_concurrent_rollouts</code> at a time, fewer while the server’s KV cache is full), scores each prompt group as soon as its <code>num_generations</code> completions finish, and computes the group’s advantages. It generates at most <code>max_staleness</code> optimizer steps of tokens ahead of the trainer.</li>
+<li>Scored samples wait in a queue tagged with the policy version that generated them. The trainer drops any sample more than <code>max_staleness</code> weight syncs old.</li>
+<li>The trainer packs samples into micro-batches of at most <code>token_budget</code> tokens, forwarding the prompt shared by a group once (tree attention), with no padding.</li>
+<li>The policy ratio is taken against vLLM’s own sampling log-probabilities, so there is no extra scoring forward pass on the trainer.</li>
+<li>Weights are synced to vLLM every <code>weight_sync_steps</code> optimizer steps: only the adapter when the server has LoRA enabled, merged weights over NCCL otherwise.</li>
+</ul>
+<section id="enabling-async-grpo" class="level3">
+<h3 class="anchored" data-anchor-id="enabling-async-grpo">Enabling async GRPO</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">use_vllm</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">async_prefetch</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_lora_sync</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span><span class="co">        # `axolotl vllm-serve` starts vLLM with LoRA enabled</span></span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">weight_sync_steps</span><span class="kw">:</span><span class="at"> </span><span class="dv">1</span><span class="co">       # weight sync every optimizer step</span></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">max_staleness</span><span class="kw">:</span><span class="at"> </span><span class="dv">4</span><span class="co">            # drop rollouts more than 4 syncs old</span></span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reward_num_workers</span><span class="kw">:</span><span class="at"> </span><span class="dv">4</span><span class="co">       # score rewards in 4 processes</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Start the server with <code>axolotl vllm-serve config.yaml</code> as usual; with <code>async_prefetch</code> it reserves <code>max_staleness + 2</code> LoRA slots, one per policy version a queued rollout may still name.</p>
+<p>Requirements:</p>
+<ul>
+<li><code>vllm_mode: server</code>. Colocate mode is not supported.</li>
+<li>FSDP2 or DDP. DeepSpeed and <code>context_parallel_size &gt; 1</code> are not supported.</li>
+<li>Conversational prompts (a list of messages in the <code>prompt</code> column). Text-only: multimodal datasets are not supported.</li>
+<li>Reward functions get each completion as an assistant message. TRL splits out reasoning and tool calls only for the chat templates it ships a response parser for (Qwen, Llama 3.1/3.2, Gemma 4 and a few others); with any other template, including axolotl’s <code>chatml</code> and <code>llama3</code>, the message content is the decoded completion.</li>
+<li>No reference model: <code>beta</code> must be 0. The loss is <code>loss_type: score_centering</code> (default, as in TRL), <code>dapo</code> or <code>cispo</code>; see <a href="#async-loss">Loss</a> below.</li>
+<li>Reward functions run in a spawned process with no GPU, so they must be picklable (module-level functions, not lambdas). Reward models are not supported.</li>
+<li>A quantized base model (QLoRA, FP8) needs <code>vllm_lora_sync: true</code>, since merged weights cannot be folded into quantized ones.</li>
+<li>The trainer packs with TRL’s tree attention, which uses the <code>kernels-community/flash-attn3</code> hub kernel, or <code>kernels-community/flash-attn4</code> on Blackwell. Where TRL’s kernel cannot load (FA3 has builds for SM80 and SM90 only, and FA4 fails to import under <code>nvidia-cutlass-dsl</code> releases it was not built against), axolotl falls back to <code>kernels-community/flash-attn2</code>.</li>
+<li>Models with recurrent or linear-attention layers share prompt prefixes too. Gated DeltaNet layers (Qwen3.5, Qwen3-Next, OLMo-Hybrid) follow the trie through TRL’s own Triton kernels (<code>patch_tree_recurrent</code>); the <a href="https://github.com/axolotl-ai-cloud/axolotl/tree/main/packages/tree-recurrence"><code>tree-recurrence</code></a> package makes the other mixers follow it: Mamba2 (Mamba2, Nemotron-H, Bamba, Granite-MoE-Hybrid) and LFM2’s short convs. Axolotl’s Kimi-Linear and Bailing models follow it through their own forwards. Mamba, Falcon-Mamba, Falcon-H1, Qwen4-exp and Qwen4 pack each rollout as its own sequence, seeing its boundaries through the same patches as <code>sample_packing</code>. On the Qwen4 families (experimental) Axolotl also replaces TRL’s tree attention with one that attends only the QSA indexer’s top-k picks, which TRL’s kernel ignores. Other recurrent models are rejected when the config or the model loads, as is a mixer whose forward <code>use_kernels</code> replaced.</li>
+</ul>
+<p>Without <code>max_steps</code>, training stops after <code>num_epochs</code> passes over the prompts and <code>max_steps</code> becomes a loose upper bound, so use <code>lr_scheduler: constant</code> or set <code>max_steps</code> for a decaying schedule.</p>
 </section>
-<section id="replay-buffer" class="level3">
-<h3 class="anchored" data-anchor-id="replay-buffer">Replay buffer</h3>
-<p>The replay buffer caches rollout groups that had learning signal (non-zero reward variance) and replaces zero-signal groups in later batches. This improves data utilization when many prompts yield no reward variance.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
-<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">replay_buffer_size</span><span class="kw">:</span><span class="at"> </span><span class="dv">100</span></span>
-<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">replay_recompute_logps</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="callout callout-style-default callout-warning callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Warning
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>When <code>replay_recompute_logps: false</code>, replayed data uses stale log-probabilities which creates an IS mismatch. Keep the default <code>true</code> unless you have a specific reason to disable it.</p>
-</div>
-</div>
+<section id="what-axolotl-adds-to-trls-trainer" class="level3">
+<h3 class="anchored" data-anchor-id="what-axolotl-adds-to-trls-trainer">What axolotl adds to TRL’s trainer</h3>
+<p><strong>Zero-signal filtering</strong> (<code>skip_zero_advantage_batches</code>, default <code>true</code>). A group whose completions all get the same reward has zero advantage everywhere: its tokens add nothing to the policy gradient but cost a full forward and backward. Async GRPO drops such samples before packing, which cut forwarded tokens per trained signal-bearing token by 20% with a quarter of the groups zero-signal, 42% with half, and 71% with three quarters (measured through TRL’s batcher and collator). As in TRL’s own loop, a group without signal is dropped in the rollout process and reaches the trainer as its id only; the trainer drops the remaining zero-advantage samples, such as completions no reward function scored. As in DAPO’s dynamic sampling, the dropped tokens also leave the loss’s token count. Dropped groups still count as consumed, so epochs and checkpoint resume stay keyed on the prompts. Watch <code>frac_zero_std_groups</code> (the share of groups without signal), <code>sample/dropped_zero_adv_groups_count</code> and <code>sample/dropped_zero_adv_count</code>. As in TRL, <code>reward</code> averages every scored completion and <code>reward_trained</code> those sent to the trainer.</p>
+<p><strong>Dropped rollouts and the end of a run.</strong> A rollout can be dropped before training for having zero advantage, being truncated under <code>mask_truncated_completions</code>, being more than <code>max_staleness</code> syncs old, or not fitting <code>token_budget</code>. Each drop counts its prompt group as consumed (<code>sample/dropped_&lt;reason&gt;_count</code>). An epoch-bounded run stops once <code>num_train_epochs</code> passes over the prompts are consumed, even when the last groups were all dropped; an optimizer step that stop interrupts is not applied. A run that trains no group during a full pass over the prompts fails with the number of groups dropped for each reason and what to change, whether <code>num_train_epochs</code> or <code>max_steps</code> bounds it.</p>
+<p><strong>Steps that train nothing.</strong> When rewards are scored on the trainer (EBFT), zero-advantage and truncated samples are taken out of the loss rather than dropped, so a whole optimizer step can hold no trained token. Such a step counts: <code>global_step</code> and the learning-rate schedule advance. It applies no update, though: Adam’s momentum and weight decay would move the weights even without a gradient, so the optimizer skips every parameter and keeps its state as it was. The weights being unchanged, the following weight sync is skipped and the policy version stays, so in-flight rollouts do not age. A group whose every sample is excluded counts toward the no-progress check like a dropped one, so a full pass over the prompts that trains nothing fails the run here too. Watch <code>batch/empty_steps_count</code> and <code>perf/weight_sync_skipped_count</code>.</p>
+<p><strong>Parallel reward workers</strong> (<code>reward_num_workers</code>). TRL scores one group at a time and runs synchronous reward functions on threads. With <code>reward_num_workers &gt; 1</code>, rewards run in that many processes and as many groups score at once. On a reward costing ~10 ms of CPU per completion, 4 workers scored groups 4.3x faster and 8 workers 6.2x; on <code>math_verify</code> checks of short answers (~1 ms each), 4 workers gave 1.6x and more workers nothing further. Each worker runs rewards on its main thread, where <code>signal.alarm</code>-based timeouts (<code>math_verify</code>) work; on threads they must be switched off.</p>
+<p><strong>Reward options.</strong> <code>reward_weights</code>, <code>multi_objective_aggregation</code> (including <code>normalize_then_sum</code> for GDPO), <code>scale_rewards</code> (<code>group</code> or <code>none</code>) and <code>mask_truncated_completions</code> keep their GRPO meaning. Advantages are normalized per group as each group finishes, so <code>scale_rewards: batch</code> is not available.</p>
+<p><span id="async-loss"><strong>Loss</strong></span> (<code>loss_type</code>). Three objectives, which differ in what happens to a token whose probability has moved since vLLM sampled it. <code>score_centering</code> is the default, as in TRL; EBFT and NeMo Gym multi-turn, which cannot score-center, default to <code>dapo</code>.</p>
+<ul>
+<li><code>dapo</code> is TRL’s clipped objective: the PPO surrogate with the ratio taken against the vLLM sampler’s log-probabilities, clipped at <code>[1 - epsilon, 1 + epsilon_high]</code>. It logs TRL’s <code>clip_ratio/*</code> metrics. Setting <code>vllm_importance_sampling_correction</code>, <code>_mode</code> or <code>_cap</code> with it is an error.</li>
+<li><code>cispo</code> (opt-in) keeps every token’s gradient. Each rollout is trained on once, so, as in synchronous GRPO, the PPO ratio is taken against the policy itself and never clips, and the policy/sampler ratio becomes a detached per-token weight: <code>vllm_importance_sampling_mode: token_truncate</code> (default) caps it at <code>vllm_importance_sampling_cap</code> (default 3.0), <code>token_mask</code> drops tokens beyond the cap. It logs <code>sampling/capped_token_frac</code>. Setting <code>epsilon</code> or <code>epsilon_high</code> with it is an error: unlike synchronous GRPO’s <code>cispo</code>, which caps at <code>epsilon_high</code>, async <code>cispo</code> caps at <code>vllm_importance_sampling_cap</code>.</li>
+<li><code>score_centering</code> (default) is TRL’s <a href="https://huggingface.co/papers/2609.20807">score centering</a> with masked importance sampling, which TRL introduced for samplers running in lower precision than the trainer. Each token’s gradient is weighted by its policy/sampler ratio, and tokens whose ratio falls outside [<code>vllm_importance_sampling_clip_min</code>, <code>vllm_importance_sampling_clip_max</code>] (default 0.5 and 5.0) are dropped. From that score, its expectation under the sampler is subtracted, so that a constant advantage does not pull the policy toward the sampler. The expectation is taken over the sampler’s <code>num_sampler_logprobs</code> most likely tokens (default 8), which the rollout worker requests from vLLM for every generated token. The vLLM server’s <code>--max-logprobs</code> must allow that many. TRL reports that serializing them costs 15-20% of generation throughput, and recommends <code>--api-server-count 8</code> on vLLM 0.32+. It logs <code>sampling/masked_mean</code> (the share of dropped tokens) and <code>sampling/sampler_mass</code> (how much of the sampler’s probability the top tokens cover). Setting <code>epsilon</code>, <code>epsilon_high</code> or <code>cispo</code>’s importance-sampling options with it is an error. It needs TRL’s own rollout loop, so EBFT and NeMo Gym multi-turn cannot use it. <code>dapo</code> stays the objective above: TRL’s clipped objective also drops tokens outside the importance-sampling bounds, but axolotl’s <code>dapo</code> does not.</li>
+</ul>
+<p><code>top_p &lt; 1</code> and <code>min_p &gt; 0</code> need <code>top_k &gt; 0</code> (e.g.&nbsp;<code>top_k: 512</code>), and with <code>top_p &lt; 1</code> or <code>top_k &gt; 0</code>, a vLLM 0.28+ server must be started with <code>--return-sampling-mask --enable-scale-out</code>, which <code>axolotl vllm-serve</code> passes for such a config. The trainer then normalizes each token’s log-probability over the candidate set it was sampled from, as vLLM did, under every loss. An older vLLM cannot return those sets, so the log-probabilities stay normalized over the whole vocabulary, with a warning; so do EBFT and NeMo Gym rollouts, which call vLLM themselves. Synchronous GRPO with vLLM importance sampling (<code>vllm_importance_sampling_correction</code>, on by default) also needs <code>top_k</code> with <code>top_p &lt; 1</code> or <code>min_p &gt; 0</code>.</p>
+<p>The policy/sampler ratio grows with staleness and trainer/inference mismatch. Under <code>dapo</code>, a token whose probability moved past <code>epsilon</code> since sampling stops getting gradient, and those are the tokens being learned. That matters when the policy moves far per step, as with LoRA or higher learning rates. On Qwen2.5-1.5B LoRA (r 16, lr 2e-5, <code>max_staleness: 4</code>) with a GSM8K accuracy + answer-format reward, <code>cispo</code> reached a 0.9 format rate in 17-20 steps, like axolotl’s removed trainer (15-18), and stayed stable over 200 steps. <code>dapo</code> took 38-49 steps, and from about step 80 its completions ran to <code>max_completion_length</code> in both of two seeds: the model stopped ending them. On 128 GSM8K test prompts, the final <code>dapo</code> models truncated 75-78% of completions and scored 0.46-0.52 accuracy; <code>cispo</code> truncated 4% and scored 0.64, the removed trainer 0.63. With <code>dapo</code>, watch <code>completions/clipped_ratio</code>. Validation warns when a LoRA or QLoRA run keeps <code>dapo</code> with rollouts allowed to be more than 2 optimizer steps old (<code>max_staleness</code> × <code>weight_sync_steps</code>; TRL’s <code>max_staleness</code> defaults to 4).</p>
+<p>Every loss logs TRL’s policy/sampler divergence metrics: <code>sampling/importance_sampling_ratio/{min,mean,max}</code> and <code>sampling/sampling_logp_difference/{mean,max}</code> (the absolute log-ratio).</p>
+<p><strong>Out-of-place merged sync.</strong> When the server has no LoRA support, TRL merges the adapter into the base weights for the send and unmerges it afterwards. In bf16 that round trip does not restore the weights: one sync changed 6% of a layer’s frozen weights, and 1000 syncs with a moving adapter left 58% changed and a 1.3% relative drift. Async GRPO instead streams <code>W + ΔW</code> computed in fp32 per parameter, so the trained model is never written to. DoRA is supported this way on a single GPU or DDP, but not under FSDP.</p>
+<p><strong>Adapter checkpoints in fp32.</strong> Under FSDP with mixed precision, TRL writes checkpoints in the bf16/fp16 compute dtype, and FSDP2 trains LoRA factors in that dtype unless <code>lora_fp32_gradients: true</code>. Async GRPO writes a LoRA adapter’s tensors in fp32 either way; a fully fine-tuned model is still written in the compute dtype, as TRL does.</p>
 </section>
-<section id="deferred-re-rolling" class="level3">
-<h3 class="anchored" data-anchor-id="deferred-re-rolling">Deferred re-rolling</h3>
-<p>Prompts where the model gets zero reward for all generations are buffered and re-injected into later batches, when the model may have improved enough to produce useful completions.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
-<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reroll_start_fraction</span><span class="kw">:</span><span class="at"> </span><span class="fl">0.5</span><span class="co">   # Start re-rolling after 50% of training</span></span>
-<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reroll_max_groups</span><span class="kw">:</span><span class="at"> </span><span class="dv">1</span><span class="co">          # Max groups to replace per batch</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Set <code>reroll_start_fraction: 1.0</code> to disable. This is most useful for tasks where the model starts weak but steadily improves.</p>
-</section>
-<section id="parallel-reward-workers" class="level3">
-<h3 class="anchored" data-anchor-id="parallel-reward-workers">Parallel reward workers</h3>
-<p>Reward functions that use <code>signal.alarm()</code> (like <code>math_verify</code>) only work in the main thread. Parallel reward workers run each function in its own subprocess:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
-<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reward_num_workers</span><span class="kw">:</span><span class="at"> </span><span class="dv">4</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Work is sharded across workers by prompt group. For simple reward functions, a single worker is usually sufficient – the overhead of IPC can exceed the computation time.</p>
+<section id="sec-data-producer-migration" class="level3">
+<h3 class="anchored" data-anchor-id="sec-data-producer-migration">Migrating from the data producer trainer</h3>
+<p>Axolotl’s own GRPO trainer, which ran behind <code>use_data_producer</code> and, before TRL shipped <code>AsyncGRPOTrainer</code>, behind <code>async_prefetch</code>, has been removed. <code>trl.use_data_producer: true</code> remains as a deprecated alias for <code>async_prefetch: true</code> with <code>max_staleness: 0</code>: rollouts of an older policy are dropped, so training stays close to on-policy (the dataloader fetches one micro-batch ahead, so a step’s first micro-batch can still be one weight sync old).</p>
+<p>The alias is slower than the trainer it replaces: every weight sync discards the generation requests still in flight. Training Qwen2.5-1.5B with LoRA on GSM8K, it dropped about 85 samples per step and took 22.5 s per step, against 16.7 s on the old synchronous path. Unless every rollout must come from the current policy, set <code>async_prefetch: true</code> and keep the default <code>max_staleness</code> (4): the same run was 12% faster per step than the old trainer’s async mode.</p>
+<p>Config validation rejects the trainer’s other options and names what replaces each:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 38%">
+<col style="width: 61%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Replacement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>use_data_producer</code></td>
+<td><code>async_prefetch: true</code> with the default <code>max_staleness</code>; <code>max_staleness: 0</code> keeps rollouts near-synchronous at the cost above</td>
+</tr>
+<tr class="even">
+<td><code>prefetch_depth</code></td>
+<td><code>max_staleness</code>: how many weight syncs a rollout may lag</td>
+</tr>
+<tr class="odd">
+<td><code>streaming_partial_batch</code>, <code>streaming_min_groups</code></td>
+<td>None needed: groups are scored as they finish</td>
+</tr>
+<tr class="even">
+<td><code>replay_buffer_size</code>, <code>replay_recompute_logps</code></td>
+<td>None: each rollout is trained on once, and <code>skip_zero_advantage_batches</code> drops samples without signal</td>
+</tr>
+<tr class="odd">
+<td><code>reroll_start_fraction</code>, <code>reroll_max_groups</code></td>
+<td>None</td>
+</tr>
+<tr class="even">
+<td><code>batch_flattening</code> (with <code>rl: grpo</code>)</td>
+<td><code>token_budget</code>: rollouts are packed padding-free up to a token budget</td>
+</tr>
+<tr class="odd">
+<td><code>off_policy_mask_threshold</code>, <code>use_bias_correction_kl</code></td>
+<td>Synchronous GRPO only</td>
+</tr>
+<tr class="even">
+<td><code>vllm_importance_sampling_mode: sequence_*</code></td>
+<td>Synchronous GRPO only; async GRPO uses the token modes</td>
+</tr>
+<tr class="odd">
+<td><code>beta</code>, <code>sync_ref_model</code>, <code>loss_type</code> other than <code>dapo</code>, <code>cispo</code> or <code>score_centering</code>, <code>num_iterations &gt; 1</code></td>
+<td>Synchronous GRPO only</td>
+</tr>
+</tbody>
+</table>
+<p><code>skip_zero_advantage_batches</code> and <code>reward_num_workers</code> apply to async GRPO. Plugins’ <code>on_rollouts_scored</code> hook is called once per optimizer step on rank 0, with the step’s prompts, completions, per-function rewards and advantages.</p>
 </section>
 </section>
 <section id="importance-sampling-and-off-policy-correction" class="level2">
 <h2 class="anchored" data-anchor-id="importance-sampling-and-off-policy-correction">Importance Sampling and Off-Policy Correction</h2>
-<p>When using async prefetch, completions are generated from a slightly older policy. IS correction adjusts the gradient to account for this mismatch.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb21"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
-<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_importance_sampling_correction</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">importance_sampling_level</span><span class="kw">:</span><span class="at"> token</span><span class="co">     # 'token' recommended (especially with Liger kernel)</span></span>
-<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">off_policy_mask_threshold</span><span class="kw">:</span><span class="at"> </span><span class="fl">0.5</span><span class="co">       # KL threshold — masks sequences that are too off-policy</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Use <code>token</code> level IS. Sequence-level has numerical issues with Liger’s chunked computation. The <code>off_policy_mask_threshold</code> (OPSM) is a safety net that drops sequences where KL divergence exceeds the threshold — 0.5 is a reasonable starting point.</p>
+<p>Synchronous GRPO recomputes log-probabilities on the trainer and weights each token by the trainer/sampler ratio, with sequence-level weights and OPSM as options. Async GRPO, by default (<code>loss_type: score_centering</code>), weights by that ratio and drops tokens outside <code>vllm_importance_sampling_clip_min</code> / <code>_max</code>, taking it from the training forward; it clips the ratio with <code>loss_type: dapo</code> and weights by it, capped, with <code>loss_type: cispo</code> (see <a href="#async-loss">Loss</a>). Synchronous GRPO:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">trl</span><span class="kw">:</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">vllm_importance_sampling_correction</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">importance_sampling_level</span><span class="kw">:</span><span class="at"> token</span><span class="co">     # 'token' recommended (especially with Liger kernel)</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">off_policy_mask_threshold</span><span class="kw">:</span><span class="at"> </span><span class="fl">0.5</span><span class="co">       # KL threshold — masks sequences that are too off-policy</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Use <code>token</code> level IS. Sequence-level has numerical issues with Liger’s chunked computation. The <code>off_policy_mask_threshold</code> (OPSM, synchronous GRPO only) is a safety net that drops sequences where KL divergence exceeds the threshold — 0.5 is a reasonable starting point.</p>
 <p>For detailed coverage of IS modes (<code>token_mask</code>, <code>token_truncate</code>, etc.), capping, and bias-corrected KL, see <a href="../docs/vllm_serving.html#sec-weight-sync">vLLM Serving — IS Correction</a>.</p>
 </section>
 <section id="scaling" class="level2">
 <h2 class="anchored" data-anchor-id="scaling">Scaling</h2>
+<section id="fused-lm-head" class="level3">
+<h3 class="anchored" data-anchor-id="fused-lm-head">Fused LM head</h3>
+<p>TRL scores GRPO and GDPO tokens, and structured EBFT’s, with a fused LM head: per-token log-probabilities are computed in chunks from the hidden states, so the <code>[batch, seq, vocab]</code> logits are never built. The head bypasses the model’s own forward, so <code>cut_cross_entropy</code> and <code>liger_fused_linear_cross_entropy</code> are not applied to these trainers (a warning says so), and <code>trl.use_liger_loss</code> only applies Liger’s layer kernels. A LoRA adapter on <code>lm_head</code> is rejected; train the head with <code>lora_modules_to_save: [lm_head]</code>.</p>
+</section>
+<section id="activation-checkpointing-and-offloading" class="level3">
+<h3 class="anchored" data-anchor-id="activation-checkpointing-and-offloading">Activation checkpointing and offloading</h3>
+<p>Both GRPO trainers, synchronous and async, take <code>activation_checkpointing</code>, including <code>selective</code> and <code>offload.all</code> / <code>offload.hidden_states</code>, as described in <a href="../docs/activation_checkpointing.html">Activation Checkpointing &amp; Offloading</a>. TRL’s GRPO trainers have no activation offloading of their own, so axolotl runs their training step inside its offload context. Selective checkpointing keeps saving attention after the synchronous trainer turns checkpointing off for its scoring pass and back on. All three are off unless the config sets them; TRL’s <code>AsyncGRPOConfig</code> alone would turn checkpointing on.</p>
+</section>
 <section id="fp8-training" class="level3">
 <h3 class="anchored" data-anchor-id="fp8-training">FP8 training</h3>
 <p>FP8 quantization halves model VRAM usage with minimal impact on training quality. It does not significantly speed up computation for small models but allows larger models to fit in memory.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fp8</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a><span class="fu">torch_compile</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fp8</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="fu">torch_compile</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1458,38 +1501,19 @@ Warning
 <section id="fsdp-fully-sharded-data-parallel" class="level3">
 <h3 class="anchored" data-anchor-id="fsdp-fully-sharded-data-parallel">FSDP (Fully Sharded Data Parallel)</h3>
 <p>FSDP distributes model parameters across multiple GPUs for training while vLLM runs on a separate GPU:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb23"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fsdp_version</span><span class="kw">:</span><span class="at"> </span><span class="dv">2</span></span>
-<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a><span class="fu">fsdp_config</span><span class="kw">:</span></span>
-<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">auto_wrap_policy</span><span class="kw">:</span><span class="at"> TRANSFORMER_BASED_WRAP</span></span>
-<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">transformer_layer_cls_to_wrap</span><span class="kw">:</span><span class="at"> Qwen2DecoderLayer</span></span>
-<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reshard_after_forward</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
-<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a><span class="fu">gradient_checkpointing_kwargs</span><span class="kw">:</span></span>
-<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">use_reentrant</span><span class="kw">:</span><span class="at"> </span><span class="ch">false</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fsdp_version</span><span class="kw">:</span><span class="at"> </span><span class="dv">2</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="fu">fsdp_config</span><span class="kw">:</span></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">auto_wrap_policy</span><span class="kw">:</span><span class="at"> TRANSFORMER_BASED_WRAP</span></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">transformer_layer_cls_to_wrap</span><span class="kw">:</span><span class="at"> Qwen2DecoderLayer</span></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reshard_after_forward</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a><span class="fu">activation_checkpointing</span><span class="kw">:</span></span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reentrant</span><span class="kw">:</span><span class="at"> </span><span class="ch">false</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Launch with:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="co"># GPU 0: vLLM</span></span>
-<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a><span class="va">CUDA_VISIBLE_DEVICES</span><span class="op">=</span>0 <span class="ex">axolotl</span> vllm-serve config.yaml</span>
-<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a><span class="co"># GPUs 0,1: Training (FSDP will use both visible GPUs)</span></span>
-<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a><span class="va">CUDA_VISIBLE_DEVICES</span><span class="op">=</span>0,1 <span class="ex">axolotl</span> train config.yaml</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="callout callout-style-default callout-warning callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Warning
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><code>async_prefetch: true</code> can deadlock with FSDP because background threads perform unsynchronized FSDP collectives across ranks. With multi-GPU FSDP, only rank 0 generates in the background thread and results are broadcast to all ranks. If you still see hangs, set <code>async_prefetch: false</code>.</p>
-</div>
-</div>
-</section>
-<section id="deepspeed-zero-3" class="level3">
-<h3 class="anchored" data-anchor-id="deepspeed-zero-3">DeepSpeed ZeRO-3</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="fu">deepspeed</span><span class="kw">:</span><span class="at"> deepspeed_configs/zero3_bf16.json</span></span>
-<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a><span class="fu">gradient_checkpointing_kwargs</span><span class="kw">:</span></span>
-<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">use_reentrant</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span><span class="co">   # Required -- non-reentrant causes CheckpointError with ZeRO-3</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co"># GPU 0: vLLM</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="va">CUDA_VISIBLE_DEVICES</span><span class="op">=</span>0 <span class="ex">axolotl</span> vllm-serve config.yaml</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a><span class="co"># GPUs 0,1: Training (FSDP will use both visible GPUs)</span></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="va">CUDA_VISIBLE_DEVICES</span><span class="op">=</span>0,1 <span class="ex">axolotl</span> train config.yaml</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1500,17 +1524,32 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>DeepSpeed ZeRO-3 requires <code>use_reentrant: true</code> for gradient checkpointing. This is the opposite of the FSDP recommendation. Non-reentrant checkpointing causes tensor metadata mismatches during recomputation with ZeRO-3’s parameter partitioning.</p>
+<p>Async GRPO runs no collectives off the main thread: rank 0 pulls samples from the rollout queue and the dataloader dispatches one packed row to each rank.</p>
+</div>
+</div>
+</section>
+<section id="deepspeed-zero-3" class="level3">
+<h3 class="anchored" data-anchor-id="deepspeed-zero-3">DeepSpeed ZeRO-3</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="fu">deepspeed</span><span class="kw">:</span><span class="at"> deepspeed_configs/zero3_bf16.json</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="fu">activation_checkpointing</span><span class="kw">:</span></span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">reentrant</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span><span class="co">   # Required -- non-reentrant causes CheckpointError with ZeRO-3</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>DeepSpeed ZeRO-3 requires <code>activation_checkpointing.reentrant: true</code>. This is the opposite of the FSDP recommendation. Non-reentrant checkpointing causes tensor metadata mismatches during recomputation with ZeRO-3’s parameter partitioning.</p>
 </div>
 </div>
 </section>
 <section id="multi-gpu-considerations" class="level3">
 <h3 class="anchored" data-anchor-id="multi-gpu-considerations">Multi-GPU considerations</h3>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 37%">
-<col style="width: 62%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Concern</th>
@@ -1527,14 +1566,18 @@ Note
 <td>Use <code>vllm_lora_sync: true</code> to avoid NCCL contention between training and vLLM</td>
 </tr>
 <tr class="odd">
-<td>FSDP + async</td>
-<td>Use <code>async_prefetch: false</code> or rely on rank-0-only background generation</td>
+<td>Generation bottleneck</td>
+<td>Add vLLM nodes; see <a href="../docs/vllm_serving.html#sec-multi-node">Multi-Node Serving</a></td>
 </tr>
 <tr class="even">
+<td>Async GRPO</td>
+<td>FSDP2 or DDP; DeepSpeed is not supported</td>
+</tr>
+<tr class="odd">
 <td>DeepSpeed + gradient checkpoint</td>
 <td>Must use <code>use_reentrant: true</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>OOM during scoring</td>
 <td>Reduce <code>micro_batch_size</code> or <code>num_generations</code>. The logits tensor scales with <code>batch_size * vocab_size</code></td>
 </tr>
@@ -1551,6 +1594,7 @@ Note
 <li><code>reward_std</code> should be &gt; 0 on most steps — all-zero means no learning signal</li>
 <li><code>entropy</code> in 0.05-0.5 — below 0.01 suggests mode collapse</li>
 <li><code>grad_norm</code> in 0.001-1.0 — &gt; 10 is unstable, 0.0 is expected when zero-advantage skip fires</li>
+<li>Async GRPO: <code>perf/rollout_wait_s</code> near 0 means training is the bottleneck, a large value means generation is; <code>sample/staleness_mean</code> shows how far behind the policy rollouts are; <code>sample/dropped_frac</code> is the share of samples filtered out</li>
 </ul>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -1609,7 +1653,7 @@ Tip
 <td><code>vllm_server_timeout</code></td>
 <td>int</td>
 <td><code>null</code></td>
-<td>Timeout (seconds) for vLLM responses</td>
+<td>Timeout (seconds) for vLLM responses (async GRPO: every request and weight sync call; TRL defaults to 1800)</td>
 </tr>
 <tr class="even">
 <td><code>num_generations</code></td>
@@ -1645,19 +1689,19 @@ Tip
 <td><code>epsilon</code></td>
 <td>float</td>
 <td><code>null</code></td>
-<td>PPO clipping lower bound</td>
+<td>PPO clipping lower bound (async GRPO: <code>loss_type: dapo</code> only)</td>
 </tr>
 <tr class="even">
 <td><code>epsilon_high</code></td>
 <td>float</td>
 <td><code>null</code></td>
-<td>PPO clipping upper bound</td>
+<td>PPO clipping upper bound (async GRPO: <code>loss_type: dapo</code> only)</td>
 </tr>
 <tr class="odd">
 <td><code>loss_type</code></td>
 <td>str</td>
 <td><code>null</code></td>
-<td>Loss formulation: <code>grpo</code>, <code>bnpo</code>, or <code>dr_grpo</code></td>
+<td>Loss formulation: <code>grpo</code>, <code>bnpo</code>, <code>dr_grpo</code> and TRL’s others; async GRPO: <code>score_centering</code> (default), <code>dapo</code> or <code>cispo</code></td>
 </tr>
 <tr class="even">
 <td><code>scale_rewards</code></td>
@@ -1835,19 +1879,19 @@ Tip
 <td><code>generation_kwargs</code></td>
 <td>dict</td>
 <td><code>null</code></td>
-<td>Additional vLLM SamplingParams (e.g., <code>stop_token_ids</code>)</td>
+<td>Additional vLLM SamplingParams (e.g., <code>stop_token_ids</code>); not with <code>async_prefetch</code></td>
 </tr>
 <tr class="odd">
 <td><code>chat_template_kwargs</code></td>
 <td>dict</td>
 <td><code>null</code></td>
-<td>Chat template kwargs (e.g., <code>{enable_thinking: false}</code>)</td>
+<td>Chat template kwargs (e.g., <code>{enable_thinking: false}</code>); overrides the top-level <code>chat_template_kwargs</code> per key</td>
 </tr>
 <tr class="even">
 <td><code>vllm_guided_decoding_regex</code></td>
 <td>str</td>
 <td><code>null</code></td>
-<td>Regex constraint for structured/guided decoding (mapped to TRL’s <code>vllm_structured_outputs_regex</code> on TRL &gt;= 1.7)</td>
+<td>Regex constraint for structured/guided decoding (mapped to TRL’s <code>vllm_structured_outputs_regex</code> on TRL &gt;= 1.7); not with <code>async_prefetch</code></td>
 </tr>
 </tbody>
 </table>
@@ -1855,12 +1899,6 @@ Tip
 <section id="async-pipeline" class="level3">
 <h3 class="anchored" data-anchor-id="async-pipeline">Async pipeline</h3>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 22%">
-<col style="width: 16%">
-<col style="width: 25%">
-<col style="width: 36%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Option</th>
@@ -1871,60 +1909,90 @@ Tip
 </thead>
 <tbody>
 <tr class="odd">
-<td><code>use_data_producer</code></td>
-<td>bool</td>
-<td><code>false</code></td>
-<td>Enable data producer protocol (required for async features)</td>
-</tr>
-<tr class="even">
 <td><code>async_prefetch</code></td>
 <td>bool</td>
 <td><code>false</code></td>
-<td>Generate next batch in background thread</td>
-</tr>
-<tr class="odd">
-<td><code>prefetch_depth</code></td>
-<td>int</td>
-<td><code>null</code></td>
-<td>Number of batches to prefetch ahead</td>
+<td>Async GRPO on TRL’s <code>AsyncGRPOTrainer</code> (also structured EBFT)</td>
 </tr>
 <tr class="even">
-<td><code>vllm_sync_interval</code></td>
+<td><code>weight_sync_steps</code></td>
 <td>int</td>
-<td><code>null</code></td>
-<td>Sync LoRA weights to vLLM every N steps</td>
+<td><code>null</code> (1)</td>
+<td>Sync weights to the rollout servers every N optimizer steps (<code>vllm_sync_interval</code> is a deprecated alias)</td>
 </tr>
 <tr class="odd">
 <td><code>vllm_lora_sync</code></td>
 <td>bool</td>
 <td><code>false</code></td>
-<td>Use filesystem LoRA sync instead of NCCL merge</td>
+<td>Sync only the LoRA adapter; makes <code>axolotl vllm-serve</code> enable LoRA</td>
 </tr>
 <tr class="even">
-<td><code>streaming_partial_batch</code></td>
-<td>bool</td>
-<td><code>null</code></td>
-<td>Score prompt groups incrementally</td>
+<td><code>vllm_merge_check_interval</code></td>
+<td>int</td>
+<td><code>50</code></td>
+<td>Log how much of the LoRA update survives merged weight sync every N steps; <code>0</code> disables</td>
 </tr>
 <tr class="odd">
-<td><code>streaming_min_groups</code></td>
+<td><code>max_staleness</code></td>
 <td>int</td>
-<td><code>null</code></td>
-<td>Minimum groups per streaming chunk</td>
+<td><code>null</code> (4)</td>
+<td>Async GRPO: drop rollouts more than N weight syncs old</td>
 </tr>
 <tr class="even">
+<td><code>max_concurrent_rollouts</code></td>
+<td>int</td>
+<td><code>null</code> (512)</td>
+<td>Async GRPO: most rollouts in flight to vLLM at once (<code>max_inflight_tasks</code> is a deprecated alias)</td>
+</tr>
+<tr class="odd">
+<td><code>token_budget</code></td>
+<td>int</td>
+<td><code>null</code></td>
+<td>Async GRPO: max tokens per rank’s micro-batch (default: vLLM <code>max_model_len</code>)</td>
+</tr>
+<tr class="even">
+<td><code>scoring_token_budget</code></td>
+<td>int</td>
+<td><code>null</code></td>
+<td>Async GRPO with rewards scored on the trainer (EBFT): max tokens per scoring forward; a rank’s scored sequences are split into as many forwards as needed (default: <code>token_budget</code>; &lt;= 0 one forward per micro-batch)</td>
+</tr>
+<tr class="odd">
 <td><code>skip_zero_advantage_batches</code></td>
 <td>bool</td>
 <td><code>true</code></td>
-<td>Skip micro-batches with zero learning signal</td>
+<td>Async GRPO: drop zero-advantage samples</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>reward_num_workers</code></td>
 <td>int</td>
 <td><code>1</code></td>
-<td>Subprocess workers for reward computation</td>
+<td>Processes for synchronous reward functions</td>
+</tr>
+<tr class="odd">
+<td><code>rollout_worker_timeout</code></td>
+<td>float</td>
+<td><code>null</code> (300)</td>
+<td>Async GRPO: abort when the rollout worker has not reported for this long (<code>heartbeat_stale_after_s</code> is a deprecated alias)</td>
 </tr>
 <tr class="even">
+<td><code>max_tool_calling_iterations</code></td>
+<td>int</td>
+<td><code>null</code></td>
+<td>Async GRPO: tool-calling turns per rollout (unlimited)</td>
+</tr>
+<tr class="odd">
+<td><code>router_aux_loss_coef</code></td>
+<td>float</td>
+<td><code>null</code></td>
+<td>Async GRPO with MoE: router load-balancing loss weight (default: the model config’s)</td>
+</tr>
+<tr class="even">
+<td><code>use_data_producer</code></td>
+<td>bool</td>
+<td><code>false</code></td>
+<td>Deprecated: <code>async_prefetch: true</code> with <code>max_staleness: 0</code>, slower than the default staleness (<a href="#sec-data-producer-migration">migration</a>)</td>
+</tr>
+<tr class="odd">
 <td><code>vllm_enable_sleep_mode</code></td>
 <td>bool</td>
 <td><code>null</code></td>
@@ -1955,7 +2023,7 @@ Tip
 <td><code>vllm_importance_sampling_correction</code></td>
 <td>bool</td>
 <td><code>null</code></td>
-<td>Enable IS correction for async distribution shift</td>
+<td>Enable IS correction for async distribution shift (async GRPO: implied by <code>loss_type: cispo</code>)</td>
 </tr>
 <tr class="even">
 <td><code>importance_sampling_level</code></td>
@@ -1967,82 +2035,43 @@ Tip
 <td><code>vllm_importance_sampling_mode</code></td>
 <td>str</td>
 <td><code>null</code></td>
-<td><code>token_mask</code>, <code>token_truncate</code>, <code>sequence_mask</code>, or <code>sequence_truncate</code></td>
+<td><code>token_mask</code>, <code>token_truncate</code>, <code>sequence_mask</code>, or <code>sequence_truncate</code> (async GRPO: token modes, <code>loss_type: cispo</code>)</td>
 </tr>
 <tr class="even">
 <td><code>vllm_importance_sampling_cap</code></td>
 <td>float</td>
 <td><code>null</code></td>
-<td>Cap C for IS ratio clipping/masking</td>
+<td>Cap C for IS ratio clipping/masking (async GRPO: <code>loss_type: cispo</code>, default 3.0)</td>
 </tr>
 <tr class="odd">
 <td><code>vllm_importance_sampling_clip_min</code></td>
 <td>float</td>
 <td><code>null</code></td>
-<td>Lower clip bound for the IS ratio (TRL &gt;= 1.6)</td>
+<td>Lower clip bound for the IS ratio (TRL &gt;= 1.6; async GRPO: <code>loss_type: score_centering</code>, default 0.5)</td>
 </tr>
 <tr class="even">
 <td><code>vllm_importance_sampling_clip_max</code></td>
 <td>float</td>
 <td><code>null</code></td>
-<td>Upper clip bound for the IS ratio (TRL &gt;= 1.6)</td>
+<td>Upper clip bound for the IS ratio (TRL &gt;= 1.6; async GRPO: <code>loss_type: score_centering</code>, default 5.0)</td>
 </tr>
 <tr class="odd">
+<td><code>num_sampler_logprobs</code></td>
+<td>int</td>
+<td><code>null</code></td>
+<td>Async GRPO, <code>loss_type: score_centering</code>: top log-probs requested from vLLM per generated token (default 8)</td>
+</tr>
+<tr class="even">
 <td><code>off_policy_mask_threshold</code></td>
 <td>float</td>
 <td><code>null</code></td>
-<td>KL threshold for off-policy sequence masking (OPSM)</td>
+<td>KL threshold for off-policy sequence masking (OPSM), synchronous GRPO</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>use_bias_correction_kl</code></td>
 <td>bool</td>
 <td><code>null</code></td>
-<td>Apply IS correction to KL divergence term</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="replay-and-re-roll" class="level3">
-<h3 class="anchored" data-anchor-id="replay-and-re-roll">Replay and re-roll</h3>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 22%">
-<col style="width: 16%">
-<col style="width: 25%">
-<col style="width: 36%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Option</th>
-<th>Type</th>
-<th>Default</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><code>replay_buffer_size</code></td>
-<td>int</td>
-<td><code>0</code></td>
-<td>Max cached high-signal groups. 0 = disabled</td>
-</tr>
-<tr class="even">
-<td><code>replay_recompute_logps</code></td>
-<td>bool</td>
-<td><code>true</code></td>
-<td>Recompute log-probs for replayed data with current model</td>
-</tr>
-<tr class="odd">
-<td><code>reroll_start_fraction</code></td>
-<td>float</td>
-<td><code>1.0</code></td>
-<td>Start re-rolling failed prompts after this fraction of training. 1.0 = disabled</td>
-</tr>
-<tr class="even">
-<td><code>reroll_max_groups</code></td>
-<td>int</td>
-<td><code>1</code></td>
-<td>Max prompt groups to replace with re-rolls per batch</td>
+<td>Apply IS correction to KL divergence term, synchronous GRPO</td>
 </tr>
 </tbody>
 </table>
@@ -2120,7 +2149,7 @@ Tip
 <td><code>use_liger_loss</code></td>
 <td>bool</td>
 <td><code>null</code></td>
-<td>Use Liger fused kernel for GRPO loss (reduces VRAM)</td>
+<td>Deprecated by TRL: GRPO scores tokens with TRL’s fused LM head, so this only applies Liger’s layer kernels</td>
 </tr>
 </tbody>
 </table>
@@ -2203,12 +2232,13 @@ Tip
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/docs\.axolotl\.ai");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -2217,8 +2247,69 @@ Tip
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -2232,6 +2323,7 @@ Tip
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2394,44 +2486,54 @@ Tip
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2529,6 +2631,9 @@ Tip
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 
